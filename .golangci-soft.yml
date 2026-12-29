@@ -6,7 +6,7 @@ linters:
     - exhaustive
     - goconst
     - godot
-    - godox
+    - godoxwwsssss
     - gomoddirectives
     - goprintffuncname
     - misspell
